@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wolf • Goat • Cabbage — Mini Puzzle Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="title">🐺 Wolf • 🐐 Goat • 🥬 Cabbage — Mini Puzzle</div>
+  </header>
+
+ <div style="
+  font-size:16px;
+  color:black;
+  background:linear-gradient(90deg, #d2faffff 0%, #c7edf9ff 100%);
+  border-radius:10px;
+  padding:10px 28px;
+  margin:12px auto 16px auto;
+  margin-left:390px;
+  width:fit-content;
+  box-shadow:0 2px 12px rgba(31,111,235,0.08);
+  font-weight:500;
+  letter-spacing:1px;
+  display:inline-block;
+">
+  💡 Click an item to load it into the boat, then press <strong style="color:#cf8c19;">Cross</strong>!
+</div>
+
+  <main class="game">
+    <div class="shore" id="left-shore">
+      <h3 style="font-size:19px; color:black;font-weight:700;
+  letter-spacing:1px;box-shadow:0 2px 12px rgba(230, 236, 244, 0.08);">Left Shore</h3>
+      <div class="items" id="left-items"></div>
+    </div>
+
+    <div class="river">
+      <div class="boat left" id="boat">
+        <div class="boat-content" id="boat-content"></div>
+        <button id="cross-btn">Cross</button>
+      </div>
+    </div>
+
+    <div class="shore" id="right-shore">
+      <h3 style="font-size:19px; color:black;font-weight:700;
+  letter-spacing:1px;box-shadow:0 2px 12px rgba(230, 236, 244, 0.08);">Right Shore</h3>
+      <div class="items" id="right-items"></div>
+    </div>
+  </main>
+
+  <section class="controls">
+    <button id="reset-btn" class="control">🔄Reset</button>
+    <button id="solve-btn" class="control">🤖Solve (auto)</button>
+    <div id="moves">Moves: <strong>0</strong></div>
+    <div id="status">Ready</div>
+  </section>
+
+  <footer>
+    <div style="margin-left:400px">
+    🚤 Tip: the farmer (🧑‍🌾) must always be with the boat. The boat can carry at most one item plus the farmer.
+    </div>
+    <div class="footer-div">
+       Made with ❤️ by Aboli 2025
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
